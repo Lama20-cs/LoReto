@@ -1,3 +1,5 @@
+https://www.figma.com/design/pQzEcF8NKp70KKoXiXeOov/Lama-LoReto?node-id=1-844&t=1D6QaoZfNw6MZf8X-1
+
 #LoReto
 
 Mobile food ordering app concept focused on intuitive meal discovery, order customization (toppings and sauces), checkout, and order status tracking.
