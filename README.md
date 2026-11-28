@@ -1,2 +1,16 @@
-# LoReto
+#LoReto
+
 Mobile food ordering app concept focused on intuitive meal discovery, order customization (toppings and sauces), checkout, and order status tracking.
+
+##My Contribution
+
+- Designed the full application independently, including color palette, typography, UI components, and screen flow.
+- Structured user journeys from browsing and customizing items to checkout and confirmation.
+
+##Key Screens & Flows
+
+- Onboarding, Sign In, and Sign Up
+- Home & Category Browsing
+- Item Customization & Order Details
+- Checkout, Order Confirmation, Tracking, and Profile
+
